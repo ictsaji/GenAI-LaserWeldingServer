@@ -1,0 +1,20 @@
+{
+  "name": "rag1server1",
+  "version": "1.0.0",
+  "description": "gen ai rag sample project 1",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "SajithGopinath",
+  "license": "ISC",
+  "dependencies": {
+    "@ai-sdk/google": "^4.0.132",
+    "ai": "^7.1.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.2",
+    "multer": "^2.5.0"
+  }
+}
