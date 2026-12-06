@@ -20,7 +20,7 @@ const crypto = require('crypto');
 // mongo connection 
 const mongoose = require('mongoose');
 const console = require("console");
-const dbUrl = "mongodb+srv://pdmsajith_db_user:3yebM6MwOBPpDV1n@rag-cluster.u5mvl1d.mongodb.net";
+const dbUrl = "mongodb+srv://pdmsajith_db_user:ebM6Mn@rag-cluster.u5mvl1d.mongodb.net";
 
 server.use( cors());
 server.use(expressRag1Server.json());
